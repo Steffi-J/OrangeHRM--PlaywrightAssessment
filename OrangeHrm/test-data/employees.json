@@ -1,0 +1,8 @@
+{
+  "addEmployee": {
+    "firstName": "Test",
+    "middleName": "Test",
+    "lastName": "User",
+    "employeeId": "{{employeeId}}"
+  }
+}
